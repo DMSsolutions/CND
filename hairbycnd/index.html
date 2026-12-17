@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAIRbyCND — Locks, Tresses & Coiffures Afro | Hommes & Femmes</title>
+<meta name="description" content="HAIRbyCND — Coiffeuse spécialisée locks, tresses, knotless, vanilles et coiffures afro pour hommes et femmes. Prestations, tarifs, galerie et prise de rendez-vous.">
+<meta name="theme-color" content="#EFE6DC">
+
+<meta property="og:title" content="HAIRbyCND — Coiffures afro, locks & tresses">
+<meta property="og:description" content="Locks, knotless, vanilles, barrels twist, nattes avec motifs. Hommes & Femmes. Découvrez les tarifs et réservez.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="#accueil" class="logo">
+      <span class="logo-main">HAIR<span class="logo-by">by</span>CND</span>
+      <span class="logo-sub">Locks &middot; Tresses &middot; Afro</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#accueil" class="nav-link">Accueil</a>
+      <a href="#apropos" class="nav-link">À propos</a>
+      <a href="#services" class="nav-link">Prestations</a>
+      <a href="#tarifs" class="nav-link">Tarifs</a>
+      <a href="#galerie" class="nav-link">Galerie</a>
+      <a href="#reels" class="nav-link">Reels</a>
+      <a href="#avis" class="nav-link">Avis</a>
+      <a href="#contact" class="nav-cta">Prendre rendez-vous</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="accueil">
+  <!-- Photo de fond : photos/locks_2.jpg (ta photo). Pour en changer, remplace ce fichier
+       ou édite le premier url() ci-dessous. -->
+  <div class="hero-bg" style="background-image:url('photos/locks_2.jpg'),url('https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=top%20down%20view%20of%20a%20black%20man%20with%20freshly%20retwisted%20short%20locks%2C%20clean%20geometric%20part%20lines%2C%20wearing%20a%20black%20jacket%2C%20softly%20blurred%20warm%20background%2C%20real%20client%20photo%2C%20high%20detail%2C%2050mm&image_size=landscape_16_9')"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+    <p class="hero-eyebrow">Coiffure afro &middot; Hommes &amp; Femmes</p>
+    <h1 class="hero-title">
+      HAIR<span class="logo-by">by</span>CND
+    </h1>
+    <p class="hero-text">
+      Locks, tresses et coiffures afro travaillées à la main, avec soin et précision.
+      Un rendu net, durable et élégant — pour elle comme pour lui.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn btn-primary">Prendre rendez-vous</a>
+      <a href="#tarifs" class="btn btn-ghost">Voir les tarifs</a>
+    </div>
+    <ul class="hero-tags">
+      <li>Locks</li>
+      <li>Knotless</li>
+      <li>Vanilles</li>
+      <li>Barrels Twist</li>
+      <li>Nattes &amp; motifs</li>
+    </ul>
+  </div>
+
+  <a href="#apropos" class="hero-scroll" aria-label="Descendre">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===================== MARQUEE (animation) ===================== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>LOCKS</span><span class="dot">&bull;</span>
+    <span>TRESSES</span><span class="dot">&bull;</span>
+    <span>KNOTLESS</span><span class="dot">&bull;</span>
+    <span>VANILLES</span><span class="dot">&bull;</span>
+    <span>BARRELS TWIST</span><span class="dot">&bull;</span>
+    <span>MOTIFS</span><span class="dot">&bull;</span>
+    <span>AFRO</span><span class="dot">&bull;</span>
+    <span>FEMMES &amp; HOMMES</span><span class="dot">&bull;</span>
+    <span>LOCKS</span><span class="dot">&bull;</span>
+    <span>TRESSES</span><span class="dot">&bull;</span>
+    <span>KNOTLESS</span><span class="dot">&bull;</span>
+    <span>VANILLES</span><span class="dot">&bull;</span>
+    <span>BARRELS TWIST</span><span class="dot">&bull;</span>
+    <span>MOTIFS</span><span class="dot">&bull;</span>
+    <span>AFRO</span><span class="dot">&bull;</span>
+    <span>FEMMES &amp; HOMMES</span><span class="dot">&bull;</span>
+  </div>
+</div>
+
+<!-- ===================== À PROPOS ===================== -->
+<section class="section" id="apropos">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <img class="about-img-main" src="photos/imagesf.jpg" alt="Locks longs naturels">
+      <img class="about-img-small" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=close%20up%20of%20hands%20carefully%20styling%20afro%20locks%2C%20natural%20hair%20detail%2C%20warm%20beige%20background%2C%20soft%20light%2C%20macro%20photography&image_size=square_hd" alt="Travail des locks à la main">
+      <div class="about-badge">
+        <strong>100%</strong>
+        <span>fait main</span>
+      </div>
+    </div>
+
+    <div class="about-text reveal">
+      <p class="eyebrow">À propos</p>
+      <h2 class="section-title">L'art des cheveux afro,<br>au détail près</h2>
+      <p>
+        Chez <strong>HAIRbyCND</strong>, chaque coiffure est pensée pour votre visage, votre
+        texture de cheveu et vos envies. Du <em>retwist</em> soigné au <em>knotless long</em>,
+        en passant par les <em>nattes avec motifs</em>, le travail se fait à la main, sans
+        précipitation.
+      </p>
+      <p>
+        Un accompagnement chaleureux, une écoute attentive et des finitions
+        impeccables : l'objectif est simple — que vous repartiez avec une coiffure qui
+        vous ressemble et qui tient dans le temps.
+      </p>
+
+      <ul class="about-list">
+        <li><span>01</span> Conseils personnalisés sur la nature de votre cheveu</li>
+        <li><span>02</span> Produits respectueux du cuir chevelu</li>
+        <li><span>03</span> Tenue longue durée &amp; finitions nettes</li>
+        <li><span>04</span> Prestations hommes &amp; femmes</li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary">Réserver un créneau</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="section section-tinted" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Prestations</p>
+      <h2 class="section-title">Ce que je réalise</h2>
+      <p class="section-lead">
+        Des coiffures protectrices et des styles afro travaillés, aussi bien pour elle que pour lui.
+      </p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a7 7 0 1 0 7 7"/><path d="M12 7.5a3.5 3.5 0 1 0 3.5 3.5"/></svg>
+        </div>
+        <h3>Locks &amp; Retwist</h3>
+        <p>Départ de locks, reprise de racines, hydratation et redéfinition des locks pour un rendu propre et durable.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l6 3 6-3"/><path d="M6 8l6 3 6-3"/><path d="M6 13l6 3 6-3"/><path d="M6 18l6 3 6-3"/></svg>
+        </div>
+        <h3>Tresses &amp; Knotless</h3>
+        <p>Box braids, knotless courte, mi-longue ou longue : tressage sans tension, léger et confortable.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3c0 4.5-3 5.5-3 9s3 4.5 3 9"/><path d="M15 3c0 4.5 3 5.5 3 9s-3 4.5-3 9"/></svg>
+        </div>
+        <h3>Vanilles &amp; Twist</h3>
+        <p>Vanilles, barrels twist, fulani twist : des styles texturés qui subliment le cheveu naturel.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3.5l5 5L8 21H3v-5z"/><path d="M13 6l5 5"/></svg>
+        </div>
+        <h3>Nattes &amp; Motifs</h3>
+        <p>Nattes simples ou travaillées avec motifs géométriques, lignes nettes et dessins sur-mesure.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18"/><path d="M7 6h10M7 10h10M7 14h10M7 18h10"/></svg>
+        </div>
+        <h3>Homme</h3>
+        <p>Barrels twist, vanilles, retwist, twists x tresses : des styles masculins nets et soignés.</p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="8.5" width="20" height="7" rx="2"/><path d="M6.5 8.5v3M10 8.5v4.5M13.5 8.5v3M17 8.5v4.5"/></svg>
+        </div>
+        <h3>Femme &amp; Longueurs</h3>
+        <p>Toutes longueurs (épaule, milieu du dos, bas du dos) avec options volume et motifs.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TARIFS ===================== -->
+<section class="section" id="tarifs">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Prestations &amp; Tarifs</p>
+      <h2 class="section-title">Nos tarifs</h2>
+      <p class="section-lead">Tout cheveu non étiré entraînera un supplément de 10&nbsp;€.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist">
+      <button class="tab is-active" data-tab="femmes" role="tab" aria-selected="true">Femmes</button>
+      <button class="tab" data-tab="hommes" role="tab" aria-selected="false">Hommes</button>
+    </div>
+
+    <div class="price-panels reveal">
+      <!-- FEMMES -->
+      <div class="price-panel is-active" id="panel-femmes">
+        <div class="price-card">
+          <h3 class="price-card-title">Femmes</h3>
+          <ul class="price-list">
+            <li><span class="price-name">Khnotless courte <em>(niveau épaule)</em></span><span class="price-dots"></span><span class="price-value">40&nbsp;€</span></li>
+            <li><span class="price-name">Khnotless mi-long <em>(milieu du dos)</em></span><span class="price-dots"></span><span class="price-value">45&nbsp;€</span></li>
+            <li><span class="price-name">Khnotless long <em>(bas du dos)</em></span><span class="price-dots"></span><span class="price-value">50&nbsp;€</span></li>
+            <li><span class="price-name">Plus</span><span class="price-dots"></span><span class="price-value">à partir de 55&nbsp;€</span></li>
+            <li><span class="price-name">Vanilles courte</span><span class="price-dots"></span><span class="price-value">35&nbsp;€</span></li>
+            <li><span class="price-name">Vanilles mi-longue</span><span class="price-dots"></span><span class="price-value">40&nbsp;€</span></li>
+            <li><span class="price-name">Vanilles longues</span><span class="price-dots"></span><span class="price-value">45&nbsp;€</span></li>
+            <li><span class="price-name">Plus</span><span class="price-dots"></span><span class="price-value">à partir de 50&nbsp;€</span></li>
+            <li><span class="price-name">Barrels Twist</span><span class="price-dots"></span><span class="price-value">35&nbsp;€</span></li>
+            <li><span class="price-name">Barrels Twist avec motif</span><span class="price-dots"></span><span class="price-value">40&nbsp;€</span></li>
+            <li><span class="price-name">Nattes simples</span><span class="price-dots"></span><span class="price-value">25&nbsp;€</span></li>
+            <li><span class="price-name">Nattes avec motifs</span><span class="price-dots"></span><span class="price-value">30&nbsp;€</span></li>
+          </ul>
+          <p class="price-note">Tout cheveu non étiré entraînera un supplément de 10&nbsp;€.</p>
+          <a href="#contact" class="btn btn-primary btn-block">Réserver cette prestation</a>
+        </div>
+      </div>
+
+      <!-- HOMMES -->
+      <div class="price-panel" id="panel-hommes">
+        <div class="price-card">
+          <h3 class="price-card-title">Hommes</h3>
+          <ul class="price-list">
+            <li><span class="price-name">Barrels Twist</span><span class="price-dots"></span><span class="price-value">35&nbsp;€</span></li>
+            <li><span class="price-name">Vanilles</span><span class="price-dots"></span><span class="price-value">35&nbsp;€</span></li>
+            <li><span class="price-name">Fulani Twist</span><span class="price-dots"></span><span class="price-value">35&nbsp;€</span></li>
+            <li><span class="price-name">Retwist</span><span class="price-dots"></span><span class="price-value">30&nbsp;€</span></li>
+            <li><span class="price-name">Retwist + Vanilles</span><span class="price-dots"></span><span class="price-value">40&nbsp;€</span></li>
+            <li><span class="price-name">Retwist + Barrels</span><span class="price-dots"></span><span class="price-value">40&nbsp;€</span></li>
+            <li><span class="price-name">Nattes simple</span><span class="price-dots"></span><span class="price-value">25&nbsp;€</span></li>
+            <li><span class="price-name">Nattes avec motifs</span><span class="price-dots"></span><span class="price-value">30&nbsp;€</span></li>
+            <li><span class="price-name">Barrels Twists x Tresses</span><span class="price-dots"></span><span class="price-value">40&nbsp;€</span></li>
+            <li><span class="price-name">Départ de locks</span><span class="price-dots"></span><span class="price-value">45&nbsp;€</span></li>
+          </ul>
+          <p class="price-note">Tout cheveu non étiré entraînera un supplément de 10&nbsp;€.</p>
+          <a href="#contact" class="btn btn-primary btn-block">Réserver cette prestation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALERIE ===================== -->
+<section class="section section-tinted" id="galerie">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Galerie</p>
+      <h2 class="section-title">Nos réalisations</h2>
+      <p class="section-lead">Un aperçu des coiffures réalisées sur rendez-vous. Cliquez pour agrandir.</p>
+    </div>
+
+    <div class="gallery reveal" id="gallery">
+      <figure class="g-item g-tall" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=back%20view%20of%20a%20woman%20with%20long%20knotless%20braids%2C%20afro%20braiding%20hairstyle%2C%20beige%20studio%20background%2C%20beauty%20editorial%20photography%2C%20high%20detail&image_size=portrait_4_3">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=back%20view%20of%20a%20woman%20with%20long%20knotless%20braids%2C%20afro%20braiding%20hairstyle%2C%20beige%20studio%20background%2C%20beauty%20editorial%20photography%2C%20high%20detail&image_size=portrait_4_3" alt="Knotless braids longues">
+        <figcaption>Knotless long</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="photos/im.jpg">
+        <img src="photos/im.jpg" alt="Locks avec motifs en raies, profil">
+        <figcaption>Motifs en raies</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="photos/images.jpg">
+        <img src="photos/images.jpg" alt="Twists serrés avec parts géométriques">
+        <figcaption>Twists serrés</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="photos/imas.jpg">
+        <img src="photos/imas.jpg" alt="Twists vues de dos">
+        <figcaption>Twists vue de dos</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="photos/locks_2.jpg">
+        <img src="photos/locks_2.jpg" alt="Retwist locks avec parts géométriques, vue du dessus">
+        <figcaption>Parts géométriques</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=young%20Black%20man%20with%20neat%20retwist%20locks%20hairstyle%20and%20fade%2C%20plain%20studio%2C%20beige%20background%2C%20soft%20light%2C%20editorial%20portrait%20photography&image_size=square_hd">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=young%20Black%20man%20with%20neat%20retwist%20locks%20hairstyle%20and%20fade%2C%20plain%20studio%2C%20beige%20background%2C%20soft%20light%2C%20editorial%20portrait%20photography&image_size=square_hd" alt="Retwist locks homme">
+        <figcaption>Retwist locks</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=afro%20hair%20with%20intricate%20braided%20cornrow%20pattern%20design%2C%20close%20up%20top%20view%2C%20beige%20studio%20lighting%2C%20beauty%20photography%2C%20high%20detail&image_size=square_hd">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=afro%20hair%20with%20intricate%20braided%20cornrow%20pattern%20design%2C%20close%20up%20top%20view%2C%20beige%20studio%20lighting%2C%20beauty%20photography%2C%20high%20detail&image_size=square_hd" alt="Nattes avec motifs">
+        <figcaption>Nattes avec motifs</figcaption>
+      </figure>
+
+      <figure class="g-item g-wide" data-src="photos/images1.jpg">
+        <img src="photos/images1.jpg" alt="Locks longs femme">
+        <figcaption>Locks longs</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=woman%20with%20fulani%20twist%20braids%20adorned%20with%20beads%2C%20afro%20hairstyle%2C%20warm%20beige%20background%2C%20beauty%20photography%20high%20detail&image_size=portrait_4_3">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=woman%20with%20fulani%20twist%20braids%20adorned%20with%20beads%2C%20afro%20hairstyle%2C%20warm%20beige%20background%2C%20beauty%20photography%20high%20detail&image_size=portrait_4_3" alt="Fulani twist">
+        <figcaption>Fulani twist</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=young%20Black%20man%20with%20neat%20cornrow%20vanilles%20hairstyle%2C%20afro%20hair%2C%20beige%20studio%20background%2C%20soft%20light%2C%20portrait%20photography&image_size=square_hd">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=young%20Black%20man%20with%20neat%20cornrow%20vanilles%20hairstyle%2C%20afro%20hair%2C%20beige%20studio%20background%2C%20soft%20light%2C%20portrait%20photography&image_size=square_hd" alt="Vanilles homme">
+        <figcaption>Vanilles homme</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=woman%20with%20barrel%20twist%20hairstyle%2C%20afro%20hair%2C%20studio%20portrait%2C%20warm%20gold%20and%20red%20background%2C%20editorial%20beauty%20photo&image_size=portrait_4_3">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=woman%20with%20barrel%20twist%20hairstyle%2C%20afro%20hair%2C%20studio%20portrait%2C%20warm%20gold%20and%20red%20background%2C%20editorial%20beauty%20photo&image_size=portrait_4_3" alt="Barrels twist femme">
+        <figcaption>Barrels twist</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=happy%20young%20Black%20woman%20with%20fresh%20knotless%20braids%20smiling%2C%20beige%20and%20gold%20tones%2C%20natural%20light%2C%20lifestyle%20portrait&image_size=square_hd">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=happy%20young%20Black%20woman%20with%20fresh%20knotless%20braids%20smiling%2C%20beige%20and%20gold%20tones%2C%20natural%20light%2C%20lifestyle%20portrait&image_size=square_hd" alt="Cliente satisfaite">
+        <figcaption>Satisfaction</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=close%20up%20of%20professional%20hand%20braiding%20technique%20on%20afro%20hair%2C%20detail%20of%20braids%2C%20warm%20light%2C%20macro%20photography&image_size=square_hd">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=close%20up%20of%20professional%20hand%20braiding%20technique%20on%20afro%20hair%2C%20detail%20of%20braids%2C%20warm%20light%2C%20macro%20photography&image_size=square_hd" alt="Détail tressage">
+        <figcaption>Le geste</figcaption>
+      </figure>
+
+      <figure class="g-item g-wide" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=elegant%20portrait%20of%20a%20black%20woman%20with%20long%20box%20braids%2C%20beige%20and%20gold%20studio%20background%2C%20editorial%20beauty%20photography%2C%20soft%20light%2C%2085mm&image_size=landscape_4_3">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=elegant%20portrait%20of%20a%20black%20woman%20with%20long%20box%20braids%2C%20beige%20and%20gold%20studio%20background%2C%20editorial%20beauty%20photography%2C%20soft%20light%2C%2085mm&image_size=landscape_4_3" alt="Box braids portrait">
+        <figcaption>Box braids</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=black%20man%20with%20short%20twists%20and%20clean%20fade%20haircut%2C%20studio%20portrait%2C%20beige%20background%2C%20soft%20light%2C%20editorial%20photography&image_size=portrait_4_3">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=black%20man%20with%20short%20twists%20and%20clean%20fade%20haircut%2C%20studio%20portrait%2C%20beige%20background%2C%20soft%20light%2C%20editorial%20photography&image_size=portrait_4_3" alt="Twists homme">
+        <figcaption>Twists &amp; fade</figcaption>
+      </figure>
+
+      <figure class="g-item" data-src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=detail%20shot%20of%20freshly%20done%20locks%20roots%20after%20retwist%2C%20clean%20partings%2C%20afro%20hair%2C%20beige%20lighting%2C%20macro%20photography&image_size=square_hd">
+        <img src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=detail%20shot%20of%20freshly%20done%20locks%20roots%20after%20retwist%2C%20clean%20partings%2C%20afro%20hair%2C%20beige%20lighting%2C%20macro%20photography&image_size=square_hd" alt="Retwist détail">
+        <figcaption>Finitions</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== REELS / ANIMATIONS ===================== -->
+<section class="section" id="reels">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">En mouvement</p>
+      <h2 class="section-title">Reels &amp; animations</h2>
+      <p class="section-lead">
+        Nos coiffures en mouvement : zoom, transitions et détails animés.
+      </p>
+    </div>
+
+    <!--
+      Astuce : pour utiliser de VRAIES vidéos (.mp4),
+      remplacez le <div class="reel-stage"> d'une carte par :
+      <video class="reel-video" src="mes-videos/reel-1.mp4" autoplay muted loop playsinline></video>
+    -->
+    <div class="reels reveal" id="reels-track">
+
+      <article class="reel-card" data-reel>
+        <div class="reel-stage">
+          <img class="reel-slide is-active" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=back%20view%20of%20a%20woman%20with%20long%20knotless%20braids%2C%20afro%20braiding%20hairstyle%2C%20beige%20studio%20background%2C%20beauty%20editorial%20photography%2C%20high%20detail&image_size=portrait_4_3" alt="">
+          <img class="reel-slide" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=close%20up%20of%20professional%20hand%20braiding%20technique%20on%20afro%20hair%2C%20detail%20of%20braids%2C%20warm%20light%2C%20macro%20photography&image_size=portrait_4_3" alt="">
+          <img class="reel-slide" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=happy%20young%20Black%20woman%20with%20fresh%20knotless%20braids%20smiling%2C%20beige%20and%20gold%20tones%2C%20natural%20light%2C%20lifestyle%20portrait&image_size=portrait_4_3" alt="">
+          <span class="reel-play" aria-hidden="true"></span>
+        </div>
+        <div class="reel-meta"><h3>Knotless long</h3><p>Tressage sans tension</p></div>
+      </article>
+
+      <article class="reel-card" data-reel>
+        <div class="reel-stage">
+          <img class="reel-slide is-active" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=young%20Black%20man%20with%20neat%20retwist%20locks%20hairstyle%20and%20fade%2C%20plain%20studio%2C%20beige%20background%2C%20soft%20light%2C%20editorial%20portrait%20photography&image_size=portrait_4_3" alt="">
+          <img class="reel-slide" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=detail%20shot%20of%20freshly%20done%20locks%20roots%20after%20retwist%2C%20clean%20partings%2C%20afro%20hair%2C%20beige%20lighting%2C%20macro%20photography&image_size=portrait_4_3" alt="">
+          <img class="reel-slide" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=black%20man%20with%20short%20twists%20and%20clean%20fade%20haircut%2C%20studio%20portrait%2C%20beige%20background%2C%20soft%20light%2C%20editorial%20photography&image_size=portrait_4_3" alt="">
+          <span class="reel-play" aria-hidden="true"></span>
+        </div>
+        <div class="reel-meta"><h3>Retwist locks</h3><p>Racines nettes &amp; propres</p></div>
+      </article>
+
+      <article class="reel-card" data-reel>
+        <div class="reel-stage">
+          <img class="reel-slide is-active" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=afro%20hair%20with%20intricate%20braided%20cornrow%20pattern%20design%2C%20close%20up%20top%20view%2C%20beige%20studio%20lighting%2C%20beauty%20photography%2C%20high%20detail&image_size=portrait_4_3" alt="">
+          <img class="reel-slide" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=woman%20with%20fulani%20twist%20braids%20adorned%20with%20beads%2C%20afro%20hairstyle%2C%20warm%20beige%20background%2C%20beauty%20photography%20high%20detail&image_size=portrait_4_3" alt="">
+          <img class="reel-slide" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=woman%20with%20barrel%20twist%20hairstyle%2C%20afro%20hair%2C%20studio%20portrait%2C%20warm%20gold%20and%20red%20background%2C%20editorial%20beauty%20photo&image_size=portrait_4_3" alt="">
+          <span class="reel-play" aria-hidden="true"></span>
+        </div>
+        <div class="reel-meta"><h3>Motifs &amp; twist</h3><p>Lignes géométriques</p></div>
+      </article>
+
+      <article class="reel-card" data-reel>
+        <div class="reel-stage">
+          <img class="reel-slide is-active" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=woman%20with%20long%20flowing%20locks%2C%20afro%20hair%2C%20elegant%20portrait%2C%20grey%20and%20beige%20studio%20background%2C%20editorial%20beauty%20photography&image_size=portrait_4_3" alt="">
+          <img class="reel-slide" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=elegant%20portrait%20of%20a%20black%20woman%20with%20long%20box%20braids%2C%20beige%20and%20gold%20studio%20background%2C%20editorial%20beauty%20photography%2C%20soft%20light%2C%2085mm&image_size=portrait_4_3" alt="">
+          <img class="reel-slide" src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=black%20man%20with%20long%20healthy%20locks%20and%20a%20clean%20fade%2C%20afro%20hair%2C%20studio%20portrait%2C%20dark%20grey%20and%20beige%20background%2C%20warm%20golden%20light%2C%20editorial%20photography&image_size=portrait_4_3" alt="">
+          <span class="reel-play" aria-hidden="true"></span>
+        </div>
+        <div class="reel-meta"><h3>Locks &amp; longueurs</h3><p>Volume, tenue &amp; finitions</p></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AVIS ===================== -->
+<section class="section section-tinted" id="avis">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Elles &amp; ils en parlent</p>
+      <h2 class="section-title">Avis clientes &amp; clients</h2>
+    </div>
+
+    <div class="testimonials reveal" id="testimonials">
+      <blockquote class="testimonial is-active">
+        <div class="stars">★★★★★</div>
+        <p>« Un travail d'une propreté incroyable. Mes knotless ont tenu plus de deux mois et les racines ne tiraient pas du tout. »</p>
+        <cite>Aïcha — Knotless long</cite>
+      </blockquote>
+      <blockquote class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>« Retwist impeccable, finitions au top. Je repars toujours avec des locks nettes et bien hydratées. »</p>
+        <cite>Kevin — Retwist locks</cite>
+      </blockquote>
+      <blockquote class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>« Les motifs de mes nattes étaient exactement ceux demandés. Beaucoup de soin et une ambiance très agréable. »</p>
+        <cite>Sarah — Nattes avec motifs</cite>
+      </blockquote>
+      <blockquote class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>« Ponctuelle, à l'écoute et très professionnelle. Mes vanilles étaient parfaites et ont duré longtemps. »</p>
+        <cite>Moussa — Vanilles</cite>
+      </blockquote>
+
+      <div class="testimonial-dots" id="testimonial-dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <p class="eyebrow">Contact &amp; rendez-vous</p>
+      <h2 class="section-title">Réservez votre<br>créneau</h2>
+      <p class="section-lead">
+        Écrivez-moi votre prestation souhaitée et une date. Je vous confirme la disponibilité
+        et le tarif exact.
+      </p>
+
+      <ul class="contact-list">
+        <li>
+          <span class="ci-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <div>
+            <strong>Téléphone / WhatsApp</strong>
+            <!-- TODO : remplacer par le vrai numéro -->
+            <a href="tel:+33600000000">+33 6 00 00 00 00</a>
+          </div>
+        </li>
+        <li>
+          <span class="ci-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+          <div>
+            <strong>E-mail</strong>
+            <a href="mailto:contact@hairbycnd.fr">contact@hairbycnd.fr</a>
+          </div>
+        </li>
+        <li>
+          <span class="ci-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.3"/></svg></span>
+          <div>
+            <strong>Instagram</strong>
+            <a href="https://instagram.com/hairbycnd" target="_blank" rel="noopener">@hairbycnd</a>
+          </div>
+        </li>
+        <li>
+          <span class="ci-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.4 2"/></svg></span>
+          <div>
+            <strong>Zone &amp; horaires</strong>
+            <p>Sur rendez-vous &middot; du mardi au samedi, 9h – 19h</p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="contact-socials">
+        <a href="https://wa.me/33600000000" target="_blank" rel="noopener" class="btn btn-primary">WhatsApp</a>
+        <a href="https://instagram.com/hairbycnd" target="_blank" rel="noopener" class="btn btn-outline">Instagram</a>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contact-form" novalidate>
+      <h3>Demande de rendez-vous</h3>
+
+      <div class="field">
+        <label for="name">Nom &amp; prénom</label>
+        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+      </div>
+
+      <div class="field">
+        <label for="phone">Téléphone</label>
+        <input type="tel" id="phone" name="phone" placeholder="06 XX XX XX XX" required>
+      </div>
+
+      <div class="field">
+        <label for="service">Prestation souhaitée</label>
+        <select id="service" name="service">
+          <optgroup label="Femmes">
+            <option>Khnotless courte (niveau épaule) — 40 €</option>
+            <option>Khnotless mi-long (milieu du dos) — 45 €</option>
+            <option>Khnotless long (bas du dos) — 50 €</option>
+            <option>Khnotless plus — à partir de 55 €</option>
+            <option>Vanilles courte — 35 €</option>
+            <option>Vanilles mi-longue — 40 €</option>
+            <option>Vanilles longues — 45 €</option>
+            <option>Vanilles plus — à partir de 50 €</option>
+            <option>Barrels Twist — 35 €</option>
+            <option>Barrels Twist avec motif — 40 €</option>
+            <option>Nattes simples — 25 €</option>
+            <option>Nattes avec motifs — 30 €</option>
+          </optgroup>
+          <optgroup label="Hommes">
+            <option>Barrels Twist — 35 €</option>
+            <option>Vanilles — 35 €</option>
+            <option>Fulani Twist — 35 €</option>
+            <option>Retwist — 30 €</option>
+            <option>Retwist + Vanilles — 40 €</option>
+            <option>Retwist + Barrels — 40 €</option>
+            <option>Nattes simple — 25 €</option>
+            <option>Nattes avec motifs — 30 €</option>
+            <option>Barrels Twists x Tresses — 40 €</option>
+            <option>Départ de locks — 45 €</option>
+          </optgroup>
+          <option>Autre / je ne sais pas encore</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="date">Date souhaitée</label>
+        <input type="date" id="date" name="date">
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Longueur, couleur, précisions…"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Envoyer la demande</button>
+      <p class="form-hint">La demande s'ouvrira dans WhatsApp avec le récapitulatif pré-rempli.</p>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-main">HAIR<span class="logo-by">by</span>CND</span>
+      <p>Coiffure afro, locks &amp; tresses — femmes et hommes.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Prestations</a>
+      <a href="#tarifs">Tarifs</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Plus</h4>
+      <a href="#galerie">Galerie</a>
+      <a href="#reels">Reels</a>
+      <a href="#avis">Avis</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+33600000000">+33 6 00 00 00 00</a>
+      <a href="mailto:contact@hairbycnd.fr">contact@hairbycnd.fr</a>
+      <a href="https://instagram.com/hairbycnd" target="_blank" rel="noopener">@hairbycnd</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> HAIRbyCND. Tous droits réservés.</p>
+      <p>Site vitrine — sur rendez-vous uniquement.</p>
+    </div>
+  </div>
+</footer>
+
+<a href="#accueil" class="to-top" id="to-top" aria-label="Retour en haut">&uarr;</a>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lb-close" aria-label="Fermer">&times;</button>
+  <img class="lb-img" id="lb-img" src="photos/images1.jpg" alt="Locks longs femme">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
